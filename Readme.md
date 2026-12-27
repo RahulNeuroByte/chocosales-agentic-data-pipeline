@@ -1,6 +1,6 @@
 # 🍫 ChocoSales: Ask Your Sales Data Anything
 
-An end-to-end data engineering pipeline and multi-agent conversational BI assistant for sales, retailer, product, and inventory analytics—powered by **Python, MySQL, LangGraph, Azure AI Foundry, FastAPI, and Streamlit**.
+An end-to-end data engineering pipeline and multi-agent conversational Bussiness Intelligence Assistant for sales, retailer, product, and inventory analytics—powered by **Python, MySQL, LangGraph, Azure AI Foundry, FastAPI, and Streamlit**.
 
 ---
 
